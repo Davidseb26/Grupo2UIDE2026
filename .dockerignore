@@ -1,0 +1,17 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+.git
+.gitignore
+Dockerfile*
+README.md
+.tests_cache
+.pytest_cache
+**/.DS_Store
+**/*.log
+**/.venv
+**/venv
